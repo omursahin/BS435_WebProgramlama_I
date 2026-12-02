@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yapılacaklar — başlangıç</title>
+    <link rel="stylesheet" href="stil.css">
+  </head>
+  <body>
+    <main>
+      <!-- ALISTIRMA 2: oge sayisi bu basligin yanina yazilacak -->
+      <h1 id="baslik">Yapılacaklar</h1>
+
+      <form id="form">
+        <label for="girdi" class="gizli">Yeni görev</label>
+        <input type="text" id="girdi" name="gorev"
+               placeholder="Ne yapılacak?" autocomplete="off">
+        <button type="submit">Ekle</button>
+      </form>
+
+      <!-- ALISTIRMA 3: "Tumunu temizle" dugmesi buraya eklenecek -->
+
+      <ul id="liste"></ul>
+    </main>
+
+    <script src="uygulama.js"></script>
+  </body>
+</html>

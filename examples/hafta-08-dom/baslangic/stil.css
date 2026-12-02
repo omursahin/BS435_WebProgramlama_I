@@ -1,0 +1,85 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 1.5rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1b2430;
+  background: #faf7f2;
+  line-height: 1.55;
+}
+
+main { max-width: 30rem; margin: 0 auto; }
+
+h1 { margin: 0 0 1rem; font-size: 1.6rem; }
+
+.sayac { color: #77808c; font-weight: 400; font-size: 1rem; }
+
+.gizli {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+form { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+
+input[type="text"] {
+  flex: 1 1 auto;
+  padding: 0.5rem 0.6rem;
+  font: inherit;
+  border: 1px solid #ded8cf;
+  background: #ffffff;
+}
+
+input[type="text"]:focus { outline: 2px solid #c2532f; outline-offset: 1px; }
+
+/* JS'in ekledigi sinif; nasil gorunecegi burada yazili. */
+input.hatali { border-color: #c2532f; background: #fdf3f0; }
+
+button {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border: 0;
+  background: #c2532f;
+  color: #faf7f2;
+  cursor: pointer;
+}
+button:hover { background: #a8451f; }
+
+button.ikincil {
+  background: transparent;
+  color: #77808c;
+  border: 1px solid #ded8cf;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+button.ikincil:hover { color: #c2532f; border-color: #c2532f; }
+
+ul { list-style: none; margin: 0; padding: 0; }
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.2rem;
+  border-bottom: 1px solid #ded8cf;
+}
+
+.yazi { flex: 1 1 auto; cursor: pointer; }
+
+/* classList.toggle("bitti") ile eklenip kaldirilan sinif */
+li.bitti .yazi { text-decoration: line-through; color: #77808c; }
+
+button.sil {
+  background: transparent;
+  color: #77808c;
+  border: 0;
+  font-size: 0.8rem;
+  padding: 0.15rem 0.4rem;
+}
+button.sil:hover { color: #c2532f; background: transparent; }
+
+.bos { color: #77808c; padding: 0.6rem 0.2rem; }
